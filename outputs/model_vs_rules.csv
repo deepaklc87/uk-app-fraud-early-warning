@@ -1,0 +1,4 @@
+method,payments held,scams caught,share of scams caught,share of alerts that are scams,scam value caught £
+Rules (2+ fired),178,66,0.4714285714285714,0.3707865168539326,192059.48
+Logistic regression,178,85,0.6071428571428571,0.47752808988764045,198805.99
+Gradient boosting,178,101,0.7214285714285714,0.5674157303370787,213087.99999999997
