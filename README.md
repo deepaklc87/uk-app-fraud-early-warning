@@ -69,7 +69,7 @@ Reimbursement rules used (Payment Systems Regulator): £85,000 maximum per claim
 ## How it works
 
 1. **Rules (SQL).** Six rules in `sql/fraud_rules.sql`: new payee and £1,000+, Confirmation of Payee mismatch, payee account under 30 days old, amount over 10 times the customer's usual, a crypto or payment-institution payee, and velocity or a new device. A payment is held when 2 or more fire.
-2. **Model (Python).** Logistic regression trained on January to September and tested on October to December, so it scores payments it has never seen. Gradient boosting is compared too: it ranks scams better but is harder to explain. At the best threshold it is only £183 cheaper, so the explainable model is used.
+2. **Model (Python).** Logistic regression trained on January to September and tested on October to December, so it scores payments it has never seen. Gradient boosting is compared too: it ranks scams better but is harder to explain. At the best threshold it is only £744 cheaper per quarter (under 2%), so the explainable model is used.
 3. **Reasons.** Every alert lists its top 3 reasons, for example "Payee account opened recently", "Much bigger than usual for this customer" or "Name does not match (CoP)".
 4. **Cost model.** Missed scams cost the bank's share of reimbursement. Held payments cost review time, plus friction if genuine. The threshold with the lowest total wins.
 
